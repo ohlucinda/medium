@@ -40,13 +40,9 @@ main {
   letter-spacing: .075em;
   line-height: 2.15;
 }
-section + section { margin-top: 2.6em; }
 p { margin: 0; }
-main > section:nth-child(-n+2) > p + p { margin-top: 2.15em; }
-p.pause { margin-top: 2.6em; }
+section + section, p + p { margin-top: 2.15em; }
 .h { text-align: right; }
-p.h + p.h { margin-top: .72em; }
-p:not(.h) + p.h, p.h + p:not(.h):not(.pause) { margin-top: 2.15em; }
 </style>
 </head>
 <body>
