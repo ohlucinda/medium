@@ -37,14 +37,15 @@ main {
   margin: auto;
   padding: 2.5em 0 15vh;
   font-size: clamp(15px, 1.35vw, 18px);
-  letter-spacing: .035em;
+  letter-spacing: .075em;
   line-height: 2.15;
 }
 section + section { margin-top: 2.6em; }
 p { margin: 0; }
-p.pause { margin-top: 1.2em; }
+p.pause { margin-top: 2.6em; }
 .h { text-align: right; }
-p + p.h, p.h + p:not(.pause) { margin-top: .72em; }
+p.h + p.h { margin-top: .72em; }
+p:not(.h) + p.h, p.h + p:not(.h):not(.pause) { margin-top: 2.15em; }
 </style>
 </head>
 <body>
