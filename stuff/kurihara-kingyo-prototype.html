@@ -8,7 +8,7 @@
 :root {
   color-scheme: dark;
   --background: #101112;
-  --text: #f4f1eb;
+  --text: #f4efe3;
   --lucinda-gold: #E2D9B2;
 }
 * { box-sizing: border-box; }
@@ -31,7 +31,15 @@ h1 {
   font-weight: 500;
   line-height: 1.25;
 }
-h1 span, .h { color: var(--lucinda-gold); }
+h1 .hime, .h { color: var(--lucinda-gold); }
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  h1 .to {
+    background-image: linear-gradient(to right, var(--text) 24%, var(--lucinda-gold) 76%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+}
 main {
   max-width: 22em;
   margin: auto;
@@ -46,7 +54,7 @@ section + section, p + p { margin-top: 2.15em; }
 </style>
 </head>
 <body>
-<h1>栗原金魚<span>とひめ</span></h1>
+<h1>栗原金魚<span class="to">と</span><span class="hime">ひめ</span></h1>
 <main>
 <section>
 <p>どうだ。</p>
